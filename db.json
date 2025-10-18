@@ -1,0 +1,12 @@
+{
+  "menu": [
+    {
+      "id": 1,
+      "name": "بيتزا مارجريتا",
+      "image": "https://www.dominos.sa/ManagedAssets/SA/product/PIZ0001/en/medium.jpg",
+      "description": "بيتزا إيطالية بالجبن والطماطم والعجينة الطازجة 🍕",
+      "price": 25,
+      "category": "Main"
+    }
+  ]
+}
